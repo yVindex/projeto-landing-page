@@ -51,12 +51,11 @@ header {
   padding: 1.5rem 4rem;
   z-index: 10;
 }
-.logo {
-  font-size: 1.8rem;
-  font-weight: 900;
-  font-style: italic;
-  letter-spacing: 0.1em;
-  color: var(--cor-neon);
+.logo img {
+  height: 40px;
+  width: auto;
+  display: block;
+  filter: brightness(0) invert(1);
 }
 nav ul {
   display: flex;
