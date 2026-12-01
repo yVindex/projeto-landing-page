@@ -15,7 +15,6 @@
   margin: 0;
   padding: 0;
 }
-
 body {
   font-family: var(--fonte-texto);
   background: var(--cor-escura);
@@ -23,11 +22,9 @@ body {
   min-height: 100vh;
   overflow-x: hidden;
 }
-
 ul {
   list-style: none;
 }
-
 a {
   text-decoration: none;
   color: inherit;
@@ -38,9 +35,56 @@ a {
   z-index: -1;
   background: linear-gradient(135deg, var(--cor-ouro), var(--cor-laranja));
 }
-
 .fundo svg {
   width: 100%;
   height: 100%;
   display: block;
+}
+header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 4rem;
+  z-index: 10;
+}
+.logo {
+  font-size: 1.8rem;
+  font-weight: 900;
+  font-style: italic;
+  letter-spacing: 0.1em;
+  color: var(--cor-neon);
+}
+nav ul {
+  display: flex;
+  gap: 2.5rem;
+}
+nav a {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  transition: color 0.3s;
+}
+nav a:hover {
+  color: var(--cor-neon);
+}
+#inicio {
+  position: relative;
+  min-height: 100vh;
+}
+.texto-vertical {
+  position: absolute;
+  left: 1.5rem;
+  top: 50%;
+  transform: translateY(-50%) rotate(180deg);
+  writing-mode: vertical-rl;
+  color: var(--cor-neon);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.4em;
 }
