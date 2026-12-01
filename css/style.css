@@ -87,3 +87,68 @@ nav a:hover {
   text-transform: uppercase;
   letter-spacing: 0.4em;
 }
+.hero-texto {
+  position: relative;
+  padding: 8rem 4rem 0 6rem;
+}
+
+.titulo {
+  position: relative;
+  z-index: 3;
+  text-align: center;
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  text-shadow: 0 0 14px rgba(110, 231, 54, 0.6);
+}
+
+.titulo span {
+  color: var(--cor-neon);
+}
+
+.palavra-outline {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  font-size: clamp(5rem, 20vw, 18rem);
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: 0.1em;
+  color: transparent;
+  -webkit-text-stroke: 2px var(--cor-ciano);
+}
+
+.promo {
+  position: relative;
+  z-index: 3;
+  text-align: right;
+  font-size: clamp(0.9rem, 1.6vw, 1.3rem);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+}
+
+.promo strong {
+  color: var(--cor-neon);
+}
+.tenis {
+  --giro: 0deg;
+  position: absolute;
+  z-index: 2;
+  top: 22%;
+  left: 14%;
+  width: clamp(280px, 38vw, 640px);
+  height: auto;
+  transform: rotate(var(--giro));
+  filter: drop-shadow(0 25px 25px rgba(0, 0, 0, 0.35));
+  pointer-events: none;
+}
+.tenis {
+  animation: flutuar 4s ease-in-out infinite;
+}
+
+@keyframes flutuar {
+  0%, 100% { transform: rotate(var(--giro)) translateY(0); }
+  50%      { transform: rotate(var(--giro)) translateY(-14px); }
+}
