@@ -111,7 +111,7 @@ nav a:hover {
   position: relative;
   z-index: 1;
   text-align: center;
-  font-size: clamp(5rem, 20vw, 18rem);
+  font-size: clamp(4rem, 15vw, 14rem);
   font-weight: 900;
   line-height: 0.9;
   letter-spacing: 0.1em;
@@ -133,14 +133,14 @@ nav a:hover {
   color: var(--cor-neon);
 }
 .tenis {
-  --giro: 0deg;
+  --giro: 38deg;
   position: absolute;
   z-index: 2;
-  top: 22%;
-  left: 14%;
-  width: clamp(280px, 38vw, 640px);
+  top: 80%;
+  left: 35%;
+  width: clamp(300px, 44vw, 860px);
   height: auto;
-  transform: rotate(var(--giro));
+  transform: translate(-50%, -50%) rotate(var(--giro));
   filter: drop-shadow(0 25px 25px rgba(0, 0, 0, 0.35));
   pointer-events: none;
 }
@@ -149,6 +149,6 @@ nav a:hover {
 }
 
 @keyframes flutuar {
-  0%, 100% { transform: rotate(var(--giro)) translateY(0); }
-  50%      { transform: rotate(var(--giro)) translateY(-14px); }
+  0%, 100% { transform: translate(-50%, -50%) rotate(var(--giro)); }
+  50%      { transform: translate(-50%, calc(-50% - 14px)) rotate(var(--giro)); }
 }
